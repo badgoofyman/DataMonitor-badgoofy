@@ -1,0 +1,21 @@
+# Visual Studio
+.vs/
+*.user
+x64/
+x86/
+Debug/
+Release/
+
+# Build outputs
+*.exe
+*.obj
+*.pdb
+*.ilk
+*.exp
+*.lib
+
+# NuGet (packages 폴더는 복원 가능하므로 제외)
+packages/
+
+# nlohmann/json 헤더는 포함 (외부 의존성 로컬 복사본)
+!include/

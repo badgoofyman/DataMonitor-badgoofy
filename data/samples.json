@@ -1,0 +1,23 @@
+[
+    {
+        "avgProductionTime": 30.0,
+        "id": "S-001",
+        "name": "테스트",
+        "stock": 100,
+        "yield": 0.92
+    },
+    {
+        "avgProductionTime": 45.0,
+        "id": "S-002",
+        "name": "GaAs 웨이퍼-4인치",
+        "stock": 50,
+        "yield": 0.85
+    },
+    {
+        "avgProductionTime": 60.0,
+        "id": "S-003",
+        "name": "SiC 기판-6인치",
+        "stock": 0,
+        "yield": 0.78
+    }
+]

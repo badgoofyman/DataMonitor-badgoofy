@@ -1,0 +1,6 @@
+[
+    {"id":"ORD-20260612-0001","sampleId":"S-001","customerName":"삼성전자","quantity":100,"status":"RESERVED"},
+    {"id":"ORD-20260612-0002","sampleId":"S-002","customerName":"SK하이닉스","quantity":30,"status":"CONFIRMED"},
+    {"id":"ORD-20260612-0003","sampleId":"S-003","customerName":"LG이노텍","quantity":20,"status":"PRODUCING"},
+    {"id":"ORD-20260612-0004","sampleId":"S-001","customerName":"삼성전자","quantity":50,"status":"RELEASE"}
+]
